@@ -1,4 +1,4 @@
-# 💳 Fraud Detection System
+# 💳 Online Fraud Detection System
 
 Machine learning project that predicts whether a transaction is fraud, using Logistic Regression and a Streamlit web app.
 
